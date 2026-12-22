@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia Capes-Global.edu 2027</title>
+<meta name="claude:search" content="Guia independente, em português, para implementar a bolsa de doutorado sanduíche no exterior pelo CAPES-Global.edu em 2027. A pessoa escolhe o mês de início e vê suas datas de viagem e chegada, segue seis etapas do aceite no SCBA à comprovação de chegada, confere cada documento, simula o primeiro pagamento e copia mensagens para o Linha Direta. Visual amarelo com janelas de avião ilustradas.">
+<meta name="description" content="Como implementar a bolsa de doutorado sanduíche do CAPES-Global.edu em 2027: aceite, Termo de Outorga, procuração, datas e chegada.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sol:#ffc61a;--noite:#16203a;--bg:light-dark(#fff,#111520);--ink:light-dark(#16203a,#eef1f8);--mudo:light-dark(#4d5874,#a9b3ca);--linha:light-dark(#d5dae6,#303850);--azul:light-dark(#1550d6,#8db4ff);--campo:light-dark(#fff3cc,#1b2131);--branco:light-dark(#fff,#111520)}
+:root[data-modo=escuro]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:112px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.02em}h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.015em}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:var(--azul);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,96px)}.cab{display:grid;gap:12px;margin-bottom:36px}.cab p{color:var(--mudo)}
+.bt{min-height:46px;padding:10px 20px;border:2px solid var(--noite);border-radius:99px;background:var(--noite);color:#fff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center}
+.scroll{overflow-x:auto}.peq{font-size:15px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try{if(localStorage.getItem('guia-modo')=='escuro')document.documentElement.dataset.modo='escuro'}catch{}</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--sol);color:var(--noite)}
+header .w{display:flex;align-items:center;gap:16px;min-height:62px}
+header b{font:700 19px "Familjen Grotesk",sans-serif;flex:none}
+header nav{display:flex;gap:4px;margin-left:auto}
+header nav a{flex:none;color:inherit;text-decoration:none;font-weight:600;font-size:16px;padding:10px;border-radius:99px}
+header nav a:hover{background:#fff8}
+#modo{flex:none;display:inline-block;min-height:44px;padding:8px 16px;border:2px solid var(--noite);border-radius:99px;background:none;color:var(--noite);font-weight:600;font-size:15px}header :focus-visible{outline-color:var(--noite)}
+@media(max-width:1260px){header .w{flex-wrap:wrap;gap:4px 16px;padding-block:8px 4px}#modo{margin-left:auto}header nav{order:3;flex:0 0 calc(100% + 24px);margin-inline:-12px}}
+@media(max-width:480px){header b{font-size:17px}#modo{padding:6px 12px;font-size:14px}#modo span{display:none}#modo::first-letter{text-transform:uppercase}header .w{column-gap:8px}}
+</style>
+<header><div class="w"><b>Guia Capes&#8209;Global.edu 2027</b>
+<nav class="scroll" aria-label="Seções"><a href="#passos">Etapas</a><a href="#datas">Datas</a><a href="#documentos">Documentos</a><a href="#pagamentos">Pagamentos</a><a href="#mensagens">Mensagens</a><a href="#duvidas">Dúvidas</a><a href="#visto">Visto</a><a href="#fontes">Fontes</a></nav><button type="button" id="modo" aria-label="Mudar para o modo escuro"><span>Modo&nbsp;</span>escuro</button></div></header>
+
+<style>
+.hero{background:var(--sol);color:var(--noite);padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,72px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .txt{display:grid;gap:20px;justify-items:start}.hero p{font-size:19px;max-width:44ch}.hero .peq{font-size:15px}
+.jan{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.4vw,32px)}
+.jan .vista{display:block;width:100%;background:none;border:0;padding:0;border-radius:44%}
+.jan button:focus-visible{outline-color:var(--noite)}
+.ms2{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.ms2 button{min-height:46px;padding:8px 18px;border:2px solid var(--noite);border-radius:99px;background:none;color:var(--noite);font-weight:600}
+.ms2 [aria-pressed=true]{background:var(--noite);color:#fff}
+.jan svg{width:100%;height:auto;display:block}
+.cort{transition:transform .7s cubic-bezier(.3,.8,.3,1);transform:translateY(-118px)}
+.vista[aria-pressed=true] .cort{transform:translateY(-262px)}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.jan{max-width:480px;width:100%;margin:auto}}
+</style>
+<div class="hero"><div class="w">
+<div class="txt">
+<h1>Sua bolsa do CAPES&#8209;Global.edu foi aprovada. Veja como implementar</h1>
+<p>Do aceite no SCBA à comprovação de chegada, com o que a CAPES pede em cada etapa. País e vigência mudam para cada bolsista, conforme o cronograma enviado. Escolha o seu mês de início para começar.</p>
+<a class="bt" href="#passos">Começar pelo aceite</a>
+<p class="peq">Guia independente, feito por quem também está no processo. Não é uma página da CAPES: o que vale é o seu edital e o que chegar pelo Linha Direta.</p>
+</div>
+<div class="jan" id="jan">
+<div><button type="button" class="vista" data-mes="2" aria-pressed="true" aria-label="Início em março ou abril">
+<svg viewBox="0 0 260 340" aria-hidden="true"><defs><clipPath id="c1"><rect x="24" y="24" width="212" height="292" rx="88"/></clipPath></defs><rect x="2" y="2" width="256" height="336" rx="108" fill="#fff"/><rect x="14" y="14" width="232" height="312" rx="97" fill="#e9e4d6"/>
+<g clip-path="url(#c1)"><rect width="260" height="340" fill="#5db4f5"/><rect y="150" width="260" height="90" fill="#93d0fb"/><circle cx="186" cy="92" r="26" fill="#fff6d0"/><path d="M0 232q130-34 260 0v110H0z" fill="#1550d6"/><path d="M30 262q40-22 74-6t44 30q-60 24-118 6z" fill="#2f9e62"/><g fill="#fff"><ellipse cx="78" cy="138" rx="44" ry="13"/><ellipse cx="98" cy="126" rx="26" ry="15"/><ellipse cx="196" cy="196" rx="50" ry="12"/><ellipse cx="180" cy="186" rx="24" ry="13"/></g><path d="M260 236 104 214l-22-30-8 2 8 34 178 62z" fill="#f4f6fb"/><path d="M260 262 84 220l-2 0 178 62z" fill="#b9c4da"/><path d="M104 214 82 184l-8 2 8 34z" fill="#e2432f"/>
+<g class="cort"><rect y="0" width="260" height="300" fill="#f6f2e8"/><rect y="286" width="260" height="14" fill="#dcd5c3"/><rect x="104" y="264" width="52" height="9" rx="4.5" fill="#c4bba5"/></g></g></svg>
+</button><div class="ms2"><button type="button" data-mes="2" aria-pressed="true">Março</button><button type="button" data-mes="3" aria-pressed="false">Abril</button></div></div>
+<div><button type="button" class="vista" data-mes="8" aria-pressed="false" aria-label="Início em setembro ou outubro">
+<svg viewBox="0 0 260 340" aria-hidden="true"><defs><clipPath id="c2"><rect x="24" y="24" width="212" height="292" rx="88"/></clipPath></defs><rect x="2" y="2" width="256" height="336" rx="108" fill="#fff"/><rect x="14" y="14" width="232" height="312" rx="97" fill="#e9e4d6"/>
+<g clip-path="url(#c2)"><rect width="260" height="340" fill="#3b3f97"/><rect y="96" width="260" height="70" fill="#c2558f"/><rect y="150" width="260" height="100" fill="#ff8a5c"/><circle cx="92" cy="206" r="34" fill="#ffe08a"/><path d="M0 232q130-34 260 0v110H0z" fill="#1b2560"/><g fill="#ffe08a"><circle cx="70" cy="270" r="2.5"/><circle cx="84" cy="276" r="2"/><circle cx="96" cy="266" r="2.5"/><circle cx="112" cy="280" r="2"/><circle cx="126" cy="270" r="2"/><circle cx="104" cy="292" r="2.5"/></g><g fill="#ffd0bd"><ellipse cx="180" cy="128" rx="46" ry="10"/><ellipse cx="164" cy="119" rx="22" ry="11"/></g><path d="M260 236 104 214l-22-30-8 2 8 34 178 62z" fill="#dfe0f2"/><path d="M260 262 84 220l-2 0 178 62z" fill="#8f93c4"/><path d="M104 214 82 184l-8 2 8 34z" fill="#e2432f"/>
+<g class="cort"><rect y="0" width="260" height="300" fill="#f6f2e8"/><rect y="286" width="260" height="14" fill="#dcd5c3"/><rect x="104" y="264" width="52" height="9" rx="4.5" fill="#c4bba5"/></g></g></svg>
+</button><div class="ms2"><button type="button" data-mes="8" aria-pressed="false">Setembro</button><button type="button" data-mes="9" aria-pressed="false">Outubro</button></div></div>
+</div></div></div>
+
+<style>
+.anu{background:var(--bg);padding-block:14px}.anu small{display:block;font-size:13px;color:var(--mudo);margin-bottom:5px}
+#anuncio{display:grid;place-items:center;text-align:center;min-height:90px;border:2px dashed var(--mudo);border-radius:12px;padding:14px 20px;font-weight:600;color:var(--ink);text-decoration:none;overflow:hidden}
+#anuncio.on{border-style:solid;border-color:var(--linha)}#anuncio.img{padding:0;border:0}#anuncio img{display:block;max-width:100%;max-height:200px;height:auto}
+</style>
+<aside class="anu" id="faixa-anuncio" hidden aria-label="Publicidade"><div class="w"><small>Publicidade</small><a id="anuncio">Espaço para anúncio</a></div></aside>
+<style>
+.agora{background:var(--noite);color:#fff;padding-block:22px}.agora .w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 32px;align-items:center}
+.agora b{font:700 26px/1.1 "Familjen Grotesk",sans-serif;color:var(--sol)}.agora p{max-width:none}
+@media(max-width:700px){.agora .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="agora" aria-live="polite"><div class="w"><b id="conta"></b><p id="situa"></p></div></div>
+
+<style>
+.et{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.et nav{display:grid;align-content:start}
+.et nav button{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;text-align:left;background:none;border:0;padding:12px 0 18px;position:relative}
+.et nav button:not(:last-child)::before{content:"";position:absolute;left:16px;top:44px;bottom:-12px;width:2px;background:var(--linha)}
+.et nav i{font:700 16px/30px "Familjen Grotesk",sans-serif;width:34px;height:34px;border:2px solid var(--linha);border-radius:50%;text-align:center;background:var(--bg)}
+.et nav b{display:block;font-weight:600;line-height:1.25;padding-top:4px}.et nav small{font-size:14px;color:var(--mudo)}
+.et nav .feita i{border-color:#1550d6;background:#1550d6;color:#fff}.et nav [aria-current] i{background:var(--sol);border-color:var(--sol);color:#16203a}.et nav [aria-current] b{color:var(--azul)}
+#painel{display:grid;gap:24px;align-content:start}#painel>h3{font-size:clamp(25px,3vw,32px)}
+.tar{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.tar li{border-bottom:1px solid var(--linha)}
+.tar label{display:grid;grid-template-columns:26px minmax(0,1fr);gap:14px;padding:15px 0;cursor:pointer}
+input[type=checkbox]{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--mudo);border-radius:7px;display:grid;place-items:center;background:var(--branco);flex:none}
+input[type=checkbox]:checked{background:#1550d6;border-color:#1550d6}input[type=checkbox]:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.tar b{font-weight:600;display:block}.tar span span{color:var(--mudo);font-size:16px}
+.tar input:checked+span b{text-decoration:line-through;text-decoration-thickness:1px}
+.cuidado{background:var(--campo);padding:20px 24px;border-radius:14px}.cuidado b{display:block;margin-bottom:4px}
+.nav2{display:flex;gap:12px;flex-wrap:wrap}.nav2 button,.sec{min-height:46px;padding:10px 20px;border-radius:99px;border:2px solid var(--ink);background:none;font-weight:600}
+.fo{font-size:15px;color:var(--mudo)}
+@media(max-width:860px){.et{grid-template-columns:minmax(0,1fr)}.et nav{display:flex;overflow-x:auto;gap:8px;margin-inline:-16px;padding:4px 16px 8px}.et nav button{flex:none;width:148px;grid-template-columns:minmax(0,1fr);gap:4px;align-content:start}.et nav button::before{display:none}}
+</style>
+<style>
+.calma{padding-block:clamp(40px,6vw,64px) 0}.calma .w>div{border:3px solid var(--sol);border-radius:20px;padding:clamp(22px,3.5vw,36px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px clamp(24px,5vw,64px);align-items:center}
+.calma h2{font-size:clamp(25px,3vw,34px)}@media(max-width:760px){.calma .w>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="calma" id="aviso-inicial"><div class="w"><div><h2>Ainda não recebeu as mensagens? Não se apavore</h2><p>A implementação está sendo gradual: alguns bolsistas recebem primeiro, outros depois. Se o Linha Direta ainda não pediu os seus documentos, isso não quer dizer que há algo errado. Acompanhe o sistema e o e-mail e, enquanto espera, adiante o que puder com este guia.</p></div></div></section>
+
+<section id="passos"><div class="w">
+<div class="cab"><h2>O que fazer em cada etapa</h2><p>Nem todo mundo recebe os pedidos na mesma ordem. Toque na etapa que chegou para você; as marcações ficam salvas neste navegador.</p></div>
+<div class="et"><nav id="etnav" aria-label="Etapas"></nav><div id="painel"></div></div>
+</div></section>
+
+<style>
+.dat{background:#1550d6;color:#fff}.dat .cab p{color:#e3ecff}
+.dini{display:grid;gap:7px;font-weight:600;justify-self:start;margin-top:10px}.dini input{min-height:50px;border:0;border-radius:12px;padding:8px 14px;background:#fff;color:#16203a;color-scheme:light;font-size:17px}
+#lt{display:grid;gap:30px}.faixa{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline}
+.faixa strong{font-weight:600;font-size:18px}.faixa p,.faixa .tri{grid-column:1/-1}.faixa p{color:#e3ecff}
+.tri{height:20px;border-radius:10px;background:#0c3aa3;position:relative;margin-block:6px}.tri i{position:absolute;inset-block:0;border-radius:10px;background:var(--sol)}
+.tri.meio i{background:repeating-linear-gradient(115deg,#ffc61a 0 7px,#0c3aa3 7px 13px)}.tri.ruim i{background:#ff9d8a}
+.tri u{position:absolute;top:-5px;bottom:-5px;width:3px;margin-left:-1px;background:#fff;border-radius:2px}
+.dat .notas{margin-top:36px;display:grid;gap:10px;color:#e3ecff}
+@media(max-width:700px){.faixa{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dat" id="datas"><div class="w">
+<div class="cab"><h2 id="tdatas" aria-live="polite">Suas datas</h2><p>O período da bolsa segue o cronograma que cada bolsista enviou. Informe o início da vigência que está no seu Termo de Outorga. A linha branca marca esse dia.</p><label class="dini">Início da minha vigência<input type="date" id="ini" min="2027-01-01" max="2028-12-31"></label></div>
+<div id="lt"></div>
+<div class="notas"><p id="muda"></p><p>Entrar no país antes do início da bolsa também depende do seu visto. Confira a data de entrada permitida.</p></div>
+</div></section>
+
+<style>
+.docs{background:var(--campo)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:center;margin-bottom:40px}
+.bar div{grid-column:1/-1;height:12px;border-radius:9px;background:var(--branco);overflow:hidden}.bar i{display:block;height:100%;background:#1550d6;transition:width .3s}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(28px,5vw,72px)}
+.gr header{position:static;background:none;color:inherit;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+.gr .fo{margin:4px 0 12px}.gr .tar label{padding:11px 0}.gr .tar b{font-weight:500}
+.onde{font-size:14px;font-weight:600;padding:3px 12px;border-radius:99px;border:2px solid currentColor}.gr .ok .onde{background:#1550d6;border-color:#1550d6;color:#fff}
+.lim{margin-top:44px}.obs{margin-top:14px;font-size:16px}
+@media(max-width:860px){.gr{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,1fr)}.bar .sec{justify-self:start}}
+</style>
+<section class="docs" id="documentos"><div class="w">
+<div class="cab"><h2>Confira antes de enviar</h2><p>São os itens que a CAPES verifica em cada documento. Tudo o que a CAPES pede por mensagem vai pelo Linha Direta. O comprovante de conta e os documentos de chegada são anexados no SCBA, como orienta a própria CAPES.</p></div>
+<div class="bar"><span id="ptx" aria-live="polite"></span><button class="sec" type="button" id="copdoc">Copiar o que falta</button><div><i id="pbar"></i></div></div>
+<div class="gr" id="grupos"></div>
+<p class="lim"><b>A CAPES recusa</b> arquivos ilegíveis, incompletos ou com informações incorretas. Abra cada PDF no celular antes de anexar: se estiver difícil de ler ali, digitalize de novo.</p>
+</div></section>
+
+<style>
+.val{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.cp{display:grid;gap:20px;align-content:start}.cp label{display:grid;gap:7px;font-weight:600}
+select{min-height:50px;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;background:var(--branco);font-size:17px;width:100%}
+input[type=range]{width:100%;height:44px;accent-color:#1550d6;margin:0}
+.res dl{margin:0;border-top:2px solid var(--ink)}.res dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--linha)}.res dt span{display:block;color:var(--mudo);font-size:15px}.res dd{margin:0;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.res h3{margin:32px 0 14px}.res .soma{font-weight:700;font-size:19px}.res .soma dd{font-weight:700}.cp .ck{display:flex;gap:14px;align-items:center;min-height:44px;cursor:pointer}
+.tot{background:var(--sol);color:#16203a;border-radius:16px;padding:22px 26px;margin-bottom:20px}.tot b{font:700 clamp(36px,5vw,52px)/1.05 "Familjen Grotesk",sans-serif;display:block}
+@media(max-width:860px){.val{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pagamentos"><div class="w">
+<div class="cab"><h2>O que você recebe, e quando</h2><p>A primeira remessa traz os auxílios e duas mensalidades, na conta do Brasil. A segunda depende dos documentos de chegada.</p></div>
+<div class="val"><div class="cp">
+<label>Destino<select id="dest"></select></label>
+<label><span>Duração no seu cronograma: <span id="mtx"></span></span><input type="range" id="meses" min="4" max="9" step="1" value="6"></label>
+<label class="ck"><input type="checkbox" id="tarde"><span>Vou chegar depois do dia 15</span></label>
+<p class="peq">Estimativa pela tabela da Portaria CAPES nº 1/2020. País, duração e valores variam: vale o que está na sua Carta de Concessão ou no Termo de Outorga.</p>
+<p class="peq">Cidades de alto custo podem ter adicional mensal de localidade, que não entra nesta conta.</p></div>
+<div class="res"><div class="tot">Primeira remessa, estimada<b id="tot"></b></div><dl id="itens"></dl><h3>Depois de comprovar a chegada</h3><dl id="resto"></dl></div></div>
+</div></section>
+
+<style>
+.msg{background:var(--campo)}.ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ms article{background:var(--branco);border-radius:16px;padding:24px;display:grid;gap:14px;grid-template-rows:auto auto 1fr auto}
+.ms pre{margin:0;font:inherit;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}.ms .sec{justify-self:start}
+@media(max-width:960px){.ms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="msg" id="mensagens"><div class="w">
+<div class="cab"><h2>Mensagens prontas</h2><p>Trate de um assunto por mensagem e preencha os espaços antes de enviar.</p></div>
+<div class="ms" id="ms"></div></div></section>
+
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,88px)}
+details{border-bottom:1px solid var(--linha)}details:first-of-type{border-top:2px solid var(--ink)}
+summary{padding:17px 36px 17px 0;font-weight:600;cursor:pointer;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:11px;font-size:26px;font-weight:400}details[open] summary::after{content:"–"}
+details p{padding-bottom:20px;color:var(--mudo)}
+.sis{display:grid;gap:22px;margin:0}.sis dt{font:700 20px "Familjen Grotesk",sans-serif}.sis dd{margin:3px 0 0;color:var(--mudo)}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="duvidas"><div class="w duo">
+<div><h2 style="margin-bottom:28px">Dúvidas da implementação</h2><div id="faq"></div></div>
+<div><h2 style="margin-bottom:28px">Onde resolver cada coisa</h2><dl class="sis" id="sis"></dl></div>
+</div></section>
+
+<style>
+.visto{background:var(--campo)}.visto .prof{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}.visto .cab{margin:0;align-content:start;gap:16px}
+@media(max-width:860px){.visto .prof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="visto" id="visto"><div class="w prof">
+<div class="cab"><h2>Visto: confira as regras do seu destino</h2><p>Cada país define o tipo de visto, os documentos, as taxas e os prazos. Consulte o site oficial do consulado ou da embaixada do seu destino antes de reunir a papelada.</p><p>Esta lista é só um ponto de partida, com o que geralmente pedem. O consulado pode exigir mais, ou dispensar algum item.</p></div>
+<ul class="tar" id="vis"></ul>
+</div></section>
+
+<style>
+footer{background:var(--noite);color:#fff;padding-block:clamp(48px,7vw,80px)}footer a{color:#fff}footer h2{margin-bottom:12px}footer .fo{color:#c6cfe3}
+footer ul{list-style:none;margin:28px 0 36px;padding:0;columns:2;column-gap:56px}footer li{break-inside:avoid;padding-bottom:16px}footer li span{display:block;color:#c6cfe3;font-size:15px}
+@media(max-width:760px){footer ul{columns:1}}
+#aviso{position:fixed;left:50%;bottom:22px;translate:-50% 0;background:#16203a;color:#fff;border:2px solid #fff;padding:12px 22px;border-radius:99px;font-weight:600;z-index:9;max-width:92vw}
+</style>
+<footer id="fontes"><div class="w"><h2>Fontes consultadas</h2><p class="fo">Conteúdo conferido em 22 de dezembro de 2026. Se o seu processo pedir algo diferente, siga a mensagem que você recebeu.</p>
+<ul id="fl"></ul>
+<p><b>Contato do programa na CAPES:</b> capesglobal.edu@capes.gov.br. Central 0800 061 6161, opção 7, de segunda a sexta, das 8h às 20h.</p>
+<p class="fo" style="margin-top:16px">Este site não tem vínculo com a CAPES nem com o MEC. <a id="repo" hidden>Sugerir correção no GitHub</a></p></div></footer>
+<div id="aviso" role="status" hidden></div>
+
+<script>
+{
+/* ============ CONTEÚDO: edite aqui ============ */
+const REPO=''; // cole o endereço do repositório para mostrar o link "Sugerir correção no GitHub"
+
+// ANÚNCIO, acima da contagem de dias. mostrar:true exibe a faixa, mostrar:false esconde. Preencha link e texto, ou link e imagem
+// (coloque a imagem na mesma pasta do index.html, por exemplo 'anuncio.png', de 970 x 90).
+const ANUNCIO={mostrar:false,link:'',texto:'',imagem:''};
+
+const FONTES={
+ msg:['Mensagens da CAPES a bolsistas Global.edu','Orientações enviadas pelo SCBA e pelo Linha Direta para as bolsas de 2027'],
+ p289:['Portaria CAPES nº 289/2018, consolidada até junho de 2026','Regulamento das bolsas no exterior','https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2888839_289.pdf/@@display-file/file'],
+ p1:['Portaria CAPES nº 1/2020','Tabela de benefícios no exterior','https://abmes.org.br/public/arquivos/legislacoes/Portaria-capes-001-2020-01-03.pdf'],
+ ed13:['Edital CAPES nº 13/2025, Global.edu','Duração da bolsa e contato do programa','https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/14072025_Edital_2636183_SEI_2634820_Edital_N__13_2025.pdf/@@display-file/file'],
+ gov:['Gov.br: obter bolsa de pós-graduação no exterior','Etapas do serviço e prazo do Termo de Outorga','https://www.gov.br/pt-br/servicos/obter-bolsa-de-pos-graduacao-no-exterior'],
+ bri:['Edital 01/2026, rede Bridges (UFSC)','Visto, prazo do Termo e benefícios','https://www.udesc.br/arquivos/udesc/id_cpmenu/23784/Doutorado_Sandui_che_17839717886967_23784.pdf'],
+ unb:['Edital 11/2026, PPGEE/UnB','Cuidados antes de gastar','https://www.ppgee.unb.br/images/editais/Doutorado_Sanduche__Edital_CAPES-GlobalEdu.pdf'],
+ puc:['Resultado final, PUCRS','O que a Carta de Concessão garante','https://portal.pucrs.br/wp-content/uploads/2026/09/2026-09-21_dse_capesglobal_final.pdf'],
+ ufba:['CAPES Global UFBA','Os dois períodos de início em 2027','https://capes-global.ufba.br/'],
+ pi:['Partiu Intercâmbio: valores da bolsa','Leitura da tabela da Portaria nº 1/2020 por moeda','https://partiuintercambio.org/bolsas-de-estudo/bolsas-de-doutorado-sanduiche-da-capes/']
+};
+
+// n: nome curto, quando, t: título, r: resumo, k: tarefas [título, detalhe], c: aviso [título, texto], f: fontes
+const ETAPAS=[
+ {n:'Aceite no SCBA',quando:'quando chegar o e-mail da CAPES',t:'Aceitar a bolsa no SCBA',r:'A CAPES avisa por e-mail que você foi contemplado. O aceite é o que libera o primeiro pagamento na conta informada.',
+  k:[['Entrar no SCBA com CPF e senha','A senha é a mesma dos outros sistemas da CAPES, como a Plataforma Sucupira.'],['Sem cadastro? Clicar em “Não possui acesso? Registre-se”','Confirme pelo link do e-mail em até 24 horas. Depois disso é preciso refazer o cadastro.'],['Aceitar o Termo de Aceite de Implementação','Vem antes dos dados bancários. Leia as condições e confirme no próprio sistema.'],['Informar a conta corrente e anexar o comprovante','Pode ser um extrato bancário. Confira agência, conta e CPF antes de avançar.'],['Anexar outros documentos, se o sistema pedir','A lista pode variar de um processo para outro.'],['Conferir se tudo foi salvo','Entre de novo no SCBA e veja se não ficou nada pendente.']],
+  c:['Dúvidas vão para o Linha Direta','O SCBA serve para dados, aceite e documentos. As conversas sobre o seu processo ficam no Linha Direta.'],f:['msg']},
+ {n:'Termo de Outorga',quando:'quando chegar pelo Linha Direta',t:'Assinar e devolver o Termo de Outorga',r:'A CAPES envia o Termo em anexo. Você assina e devolve o documento completo, em PDF, pelo Linha Direta.',
+  k:[['Conferir seus dados, a instituição e a vigência','É mais simples corrigir antes de assinar.'],['Ler a Cláusula Quarta, dos benefícios','É ela que trata da perda dos auxílios para quem viaja cedo demais.'],['Assinar pelo Gov.br: basta a última página','Não é preciso assinar nem rubricar as outras. Envie o arquivo que o próprio Gov.br gera.'],['Ou assinar à mão: rubricar todas as páginas','Rubrique cada página e assine no campo de assinatura. Escolha só uma das duas formas.'],['Enviar todas as páginas em um PDF','Pelo Linha Direta, não por e-mail.']],
+  c:['Qual é o prazo?','A mensagem da CAPES não fixa uma data. O gov.br fala em até 15 dias, e a rede Bridges pede 45 dias antes da viagem. Devolva assim que conferir.'],f:['msg','gov','bri']},
+ {n:'Bolsa no Brasil',quando:'antes dos pagamentos',t:'Comprovar a suspensão da bolsa no Brasil',r:'Vale para quem recebe bolsa de doutorado paga com recursos públicos federais. Sem a declaração, a CAPES não dá andamento aos pagamentos.',
+  k:[['Bolsa da CAPES: pedir a declaração à coordenação do PPG','É a própria coordenação que emite.'],['Bolsa do CNPq: falar com a coordenação do PPG','Quem emite é o CNPq, mas a coordenação precisa intervir no pedido.'],['Conferir o período','A suspensão deve cobrir exatamente a vigência da bolsa no exterior.'],['Enviar a declaração pelo Linha Direta','Em PDF, na mensagem em que ela foi solicitada.']],
+  c:['Pedir cedo não corta sua bolsa antes','A declaração pode ser emitida a qualquer momento, mas a suspensão só vale durante a vigência no exterior.'],f:['msg']},
+ {n:'Procuração',quando:'o quanto antes',t:'Nomear um procurador no Brasil',r:'É a pessoa que responde por você nas obrigações da bolsa enquanto estiver fora. A exigência está no Termo e no art. 51 da Portaria nº 289/2018.',
+  k:[['Escolher alguém de confiança que fique no Brasil','Combine antes o que a pessoa terá de fazer.'],['Usar o modelo anexado na mensagem da CAPES','O texto precisa trazer o que o modelo pede, mesmo se você fizer uma procuração pública.'],['Colher as duas assinaturas','A sua e a do procurador.'],['Ir ao cartório','Particular: reconheça firma. Pública: leve o modelo da CAPES para o cartório seguir.'],['Enviar pelo Linha Direta','Guarde o original com o procurador.']],
+  c:['Particular ou pública: as duas servem','A pública não é obrigatória. Basta a particular com firma reconhecida em cartório, desde que siga o modelo enviado pela CAPES.'],f:['msg','p289']},
+ {n:'Visto, seguro e passagem',quando:'até o embarque',t:'Fechar visto, seguro e passagem',r:'Aqui um erro de data custa caro. Veja as suas datas antes de comprar.',
+  k:[['Obter o visto para todo o período','Visto de turismo não é aceito. Veja <a href="#visto">o que costumam pedir</a>.'],['Contratar um seguro com as três coberturas exigidas','Médico-hospitalar no destino, repatriação funerária e acompanhamento de um familiar em caso grave. O ideal é que a vigência inclua os dias da viagem de ida e de volta.'],['Pedir apólice e recibo com o valor pago','Você vai precisar dos dois na chegada.'],['Comprar a passagem com embarque dentro dos 30 dias','Mais cedo que isso, só com autorização formal da CAPES.'],['Guardar o bilhete com nome, voo e valor','Reserva sem valor pago não basta.'],['Separar cópias com o procurador','Apólice, passaporte e Termo assinado.']],
+  c:['Mais de 30 dias antes, você perde dois auxílios','Quem viaja com antecedência maior que 30 dias do início da vigência fica sem o auxílio deslocamento de ida e sem o auxílio instalação.'],f:['msg','p289','bri']},
+ {n:'Chegada ao exterior',quando:'no primeiro mês da bolsa',t:'Comprovar a chegada',r:'Os documentos de chegada liberam a segunda remessa de pagamentos. O envio é no SCBA, não no Linha Direta.',
+  k:[['Chegar até o dia 15 do mês de início','A partir do dia 16, uma mensalidade futura cai pela metade.'],['Fotografar a página do passaporte com o carimbo','Se a imigração não carimbar, pergunte no Linha Direta qual comprovante enviar.'],['Abrir o SCBA na opção “Documentos”','O que falta no seu processo aparece em vermelho.'],['Anexar bilhete, cartão de embarque, passaporte e seguro','Confira cada um na lista abaixo antes de enviar.'],['Voltar ao SCBA para ver se foi aprovado','Arquivo ilegível, incompleto ou com erro é recusado.']],
+  c:['Não deixe para depois','O regulamento dá 30 dias para passaporte e seguro. Como a segunda remessa depende desse envio, faça na primeira semana.'],f:['msg','p289']}
+];
+
+// [id, nome, onde enviar, observação, itens que a CAPES confere, opcional?]
+const DOCS=[
+ ['conta','Comprovante de conta','SCBA','Depois do Termo de Aceite de Implementação',['Conta corrente em seu nome, no Brasil','Extrato bancário ou outro comprovante da conta','Dados iguais aos digitados no sistema']],
+ ['termo','Termo de Outorga','Linha Direta','Depois do aceite',['Pelo Gov.br: assinatura só na última página. À mão: rubrica em todas as páginas','Documento completo, sem página faltando','Arquivo em PDF']],
+ ['susp','Declaração de suspensão','Linha Direta','Só para quem tem bolsa federal de doutorado',['Emitida pelo PPG (bolsa CAPES) ou pelo CNPq','Período igual ao da vigência no exterior'],1],
+ ['proc','Procuração','Linha Direta','O quanto antes',['Segue o modelo enviado pela CAPES','Cita as obrigações da bolsa no exterior junto à CAPES','Assinada por você e pelo procurador','Particular com firma reconhecida em cartório, ou pública']],
+ ['bil','Bilhete eletrônico de ida','SCBA','Na chegada',['Dados do voo','Seu nome','Valor pago']],
+ ['emb','Cartão de embarque','SCBA','Na chegada',['Identificação do voo','Data de embarque']],
+ ['pass','Passaporte','SCBA','Na chegada',['Página com seus dados pessoais','Página com o carimbo de chegada']],
+ ['seg','Seguro-saúde','SCBA','Na chegada',['Tudo em um único PDF','Vigência que cobre a bolsa inteira','Valor pago ou recibo','Cobertura médico-hospitalar no país de destino','Repatriação funerária','Acompanhamento de um familiar em caso grave','Essas informações destacadas no documento'],0,'O ideal é que o seguro cubra também as datas da viagem de ida e da volta, não só o período da bolsa.']
+];
+
+// [destino, símbolo, mensalidade, seguro por mês, deslocamento]
+const VAL=[['Estados Unidos','US$',1300,90,1260],['Zona do euro','€',1300,90,950],['Reino Unido','£',1300,90,850],['Canadá','CA$',1470,100,1680],['Austrália','A$',1650,110,3320],['Japão','¥',148890,9480,184380],['América do Sul','US$',1300,90,550],['América Central','US$',1300,90,1260],['África','US$',1300,90,1300],['Ásia, exceto Japão','US$',1300,90,1730]];
+
+// [título, para quem, texto]
+const MSG=[
+ ['Enviar o Termo assinado','Linha Direta','Prezado(a) técnico(a),\n\nEncaminho em anexo o Termo de Outorga assinado, completo e em PDF, referente ao processo nº ________.\n\nSolicito a confirmação do recebimento e a indicação de qualquer pendência.\n\nAtenciosamente,\n________'],
+ ['Pedir a declaração de suspensão','Coordenação do seu PPG','Prezado(a) coordenador(a),\n\nFui contemplado(a) com bolsa de doutorado sanduíche no exterior pelo CAPES-Global.edu, com vigência de ____/____ a ____/____.\n\nA CAPES solicita declaração de suspensão da minha bolsa no país, financiada por ________ (CAPES ou CNPq), exatamente durante esse período. Se a bolsa for do CNPq, peço o apoio da coordenação para solicitar o documento à agência.\n\nOs pagamentos no exterior dependem dessa declaração.\n\nAtenciosamente,\n________'],
+ ['Enviar a procuração','Linha Direta','Prezado(a) técnico(a),\n\nEncaminho em anexo a procuração referente ao processo nº ________, feita conforme o modelo enviado pela CAPES e assinada por mim e pelo(a) procurador(a).\n\nTipo: ________ (particular com firma reconhecida em cartório ou pública)\n\nProcurador(a): ________\n\nAtenciosamente,\n________'],
+ ['Pedir para viajar mais cedo','Linha Direta','Prezado(a) técnico(a),\n\nMinha bolsa, processo nº ________, tem início em ____/____/2027. Preciso viajar em ____/____/____, com mais de 30 dias de antecedência, pelo seguinte motivo: ________.\n\nSolicito autorização formal da CAPES para esse afastamento, sem prejuízo dos auxílios deslocamento e instalação. Aguardo a resposta antes de comprar a passagem.\n\nAtenciosamente,\n________'],
+ ['Pedir mudança de data','Linha Direta','Prezado(a) técnico(a),\n\nSolicito a alteração da vigência da minha bolsa, processo nº ________.\n\nVigência atual: ____/____ a ____/____\nVigência solicitada: ____/____ a ____/____\nMotivo: ________\n\nAnexo a carta atualizada da instituição de destino e a concordância do meu orientador.\n\nAtenciosamente,\n________'],
+ ['Perguntar sobre uma pendência','Linha Direta','Prezado(a) técnico(a),\n\nNo processo nº ________, enviei em ____/____ o documento ________, mas o SCBA ainda mostra pendência nesse item.\n\nPoderia informar o que precisa ser corrigido e até quando devo reenviar?\n\nAtenciosamente,\n________']
+];
+
+const FAQ=[
+ ['Preciso assinar todas as páginas do Termo de Outorga?','Pelo Gov.br, não: basta assinar a última página. Se assinar à mão, rubrique todas. Nos dois casos, envie o documento completo em PDF pelo Linha Direta.'],
+ ['O que cai no primeiro pagamento?','Os auxílios e duas mensalidades, na sua conta no Brasil. A segunda remessa vem depois que você comprova a chegada e, pela Portaria nº 289/2018, é paga no exterior. A rede Bridges informa que bolsas de até 6 meses podem ser pagas todas no Brasil, então confirme no Linha Direta.'],
+ ['Posso comprar a passagem antes de assinar o Termo?','Não é recomendado. A Carta de Concessão pode ser cancelada por falta de orçamento ou por dados incorretos, e a rede da UnB orienta a não gastar nada antes da assinatura.'],
+ ['E se eu chegar depois do dia 15?','Você recebe metade de uma mensalidade futura, e o desconto também atinge o adicional de localidade, se houver. Esse valor não é devolvido no fim da bolsa. Ainda assim, é preciso chegar dentro do primeiro mês.'],
+ ['A procuração precisa ser pública?','Não. Pode ser particular, com firma reconhecida em cartório. Se preferir a pública, ela também serve, desde que traga o que o modelo da CAPES pede.'],
+ ['Posso assinar a procuração pelo Gov.br?','A mensagem da CAPES aceita Gov.br para o Termo de Outorga. Para a procuração particular, ela pede reconhecimento de firma em cartório. Se quiser usar assinatura eletrônica, pergunte antes no Linha Direta.'],
+ ['Não recebo bolsa no Brasil. Preciso da declaração de suspensão?','A exigência é para quem recebe bolsa de doutorado com recursos federais. Se o pedido aparecer no seu processo mesmo assim, responda informando que não é bolsista.'],
+ ['Meu destino tem saúde pública. Ainda preciso de seguro?','Sim. O seguro é obrigatório e precisa ter as três coberturas exigidas, com vigência durante toda a bolsa.'],
+ ['O Global.edu paga adicional para dependentes?','O edital da rede Bridges diz que não. Confirme no edital da sua rede antes de planejar a mudança com a família.']
+];
+
+const SIS=[['SCBA','Aceite, dados bancários e documentos de chegada. Pendências aparecem em vermelho na opção “Documentos”.','https://scba.capes.gov.br/scba/'],['Linha Direta','Conversa com o técnico, Termo de Outorga, procuração, declaração e pedidos de autorização.','https://linhadireta.capes.gov.br/'],['Gov.br','Assinatura eletrônica do Termo de Outorga.','https://www.gov.br/pt-br'],['Coordenação do PPG','Emite a declaração de suspensão da bolsa CAPES ou intermedeia o pedido ao CNPq.'],['Cartório','Reconhecimento de firma da procuração particular ou emissão da pública.']];
+
+// o que geralmente pedem para o visto: [item, detalhe]
+const VISTO=[
+ ['Passaporte','Confira a validade mínima exigida pelo país.'],
+ ['Carta de Concessão com os valores discriminados','Ela mostra quanto você vai receber da CAPES. Se a sua não detalhar os valores, peça pelo Linha Direta.'],
+ ['Certidão de antecedentes criminais','Veja qual órgão deve emitir e por quanto tempo ela vale para o consulado.'],
+ ['Tradução dos documentos em português','Verifique se precisa ser juramentada e para qual idioma.'],
+ ['Apostila nos documentos','Confira nas normas do visto quais precisam e se a tradução também deve ser apostilada.']
+];
+
+/* ============ FUNCIONAMENTO ============ */
+const $=i=>document.getElementById(i),KEY='guia-sanduiche-2027';
+const st={ini:'',mes:2,p:0,ok:{},dest:1,m:6,tarde:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+Object.assign(st,window.claude?.hot?.data||{});
+if(!st.v){const o={...st.ok},m={'p0-2':'p0-3','p0-3':'p0-4','p0-4':'p0-2','k-conta-1':'k-conta-2'};for(const k in m)delete st.ok[k];for(const k in m)if(o[k])st.ok[m[k]]=true;st.v=3}
+if(st.v<4){if(st.ok['p1-3'])st.ok['p1-4']=true;delete st.ok['p1-3'];st.v=4}
+if(st.j){if(st.j==2)st.mes=8;delete st.j}
+if(!st.ini)st.ini=`2027-${String(st.mes+1).padStart(2,'0')}-01`;
+const salva=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+window.claude?.hot?.snapshot?.(()=>st);
+const avisa=t=>{const a=$('aviso');a.textContent=t;a.hidden=false;clearTimeout(avisa.t);avisa.t=setTimeout(()=>a.hidden=true,2600)};
+const copia=async t=>{try{await navigator.clipboard.writeText(t);avisa('Texto copiado')}catch{avisa('Não foi possível copiar. Selecione o texto.')}};
+const lk=f=>FONTES[f][2]?`<a href="${FONTES[f][2]}" target="_blank" rel="noopener">${FONTES[f][0]}</a>`:`<b>${FONTES[f][0]}</b>`;
+const caixa=(id,n,d='')=>`<li><label><input type="checkbox" data-id="${id}" ${st.ok[id]?'checked':''}><span><b>${n}</b>${d&&`<span>${d}</span>`}</span></label></li>`;
+const dif=(a,b)=>Math.round((a-b)/864e5);
+const ext=d=>`${d.getDate()==1?'1º':d.getDate()} de ${d.toLocaleDateString('pt-BR',{month:'long'})}`;
+const hoje=()=>{const h=new Date();return new Date(h.getFullYear(),h.getMonth(),h.getDate())};
+
+function datas(){
+ const [A,M,G]=st.ini.split('-').map(Number),mm=M-1,ini=new Date(A,mm,G),mais=n=>new Date(A,mm,G+n),cedo=mais(-30),d15=new Date(A,mm,16),prox=new Date(A,mm+1,1),fim=new Date(A,mm+1,0),d=dif(ini,hoje()),nm=ini.toLocaleDateString('pt-BR',{month:'long'}),tarde=G>15;
+ for(const b of document.querySelectorAll('[data-mes]')){const s=A==2027&&(b.classList.contains('vista')?(mm<6)==(b.dataset.mes<6):b.dataset.mes==mm);b.setAttribute('aria-pressed',s)}
+ $('ini').value=st.ini;
+ $('conta').textContent=d>1?`Faltam ${d} dias`:d==1?'Falta 1 dia':d==0?'Começa hoje':'Bolsa iniciada';
+ $('situa').textContent=`Início em ${ext(ini)}. Embarque a partir de ${ext(cedo)}`+(tarde?' e confirme no Linha Direta a data limite de chegada.':` e chegue até 15 de ${nm} para receber tudo.`)+' Ajuste a data em “Datas”.';
+ $('tdatas').textContent=`Suas datas para o início em ${ext(ini)}`;
+ const a=mais(-45),z=new Date(A,mm+1,8),T=dif(z,a),x=q=>dif(q,a)/T*100,D=[
+  ['Cedo demais',`antes de ${ext(cedo)}`,'Sem auxílio deslocamento de ida e sem auxílio instalação, salvo autorização formal da CAPES.',a,cedo,'ruim'],
+  ...(tarde?[['Período seguro para viajar',`de ${ext(cedo)} a ${ext(ini)}`,'Auxílios mantidos.',cedo,mais(1),''],
+   ['Chegada depois do início',`até ${ext(fim)}`,'A regra do desconto conta a partir do dia 16 do mês. Como a sua vigência começa depois do dia 15, confirme no Linha Direta se ela se aplica.',mais(1),prox,'meio']]
+  :[['Período seguro para viajar e chegar',`de ${ext(cedo)} a 15 de ${nm}`,'Auxílios mantidos e mensalidade integral.',cedo,d15,''],
+   ['Chegada com desconto',`de 16 a ${fim.getDate()} de ${nm}`,'Metade de uma mensalidade futura, sem compensação no fim.',d15,prox,'meio']]),
+  ['Fora do prazo',`depois de ${ext(fim)}`,'A chegada deve ocorrer dentro do primeiro mês da bolsa.',prox,z,'ruim']];
+ $('lt').innerHTML=D.map(([n,q,t,i,f,c])=>`<div class="faixa"><h3>${n}</h3><strong>${q}</strong><div class="tri ${c}"><i style="left:${x(i)}%;width:${Math.max(0,x(f)-x(i))}%"></i><u style="left:${x(ini)}%"></u></div><p>${t}</p></div>`).join('');
+ const lim=mais(-90),pas=dif(lim,hoje())<0;
+ $('muda').textContent=`Para mudar a data de início, o regulamento pede 90 dias de antecedência: até ${ext(lim)} de ${lim.getFullYear()}${pas?', prazo que já passou. Se precisar mudar, escreva hoje pelo Linha Direta.':'.'}`;
+}
+// na etapa do Termo, basta uma das duas formas de assinar
+const feita=i=>ETAPAS[i].k.every((_,n)=>st.ok[`p${i}-${n}`]||(i==1&&(n==2&&st.ok['p1-3']||n==3&&st.ok['p1-2'])));
+function etapas(){
+ const a=st.p,E=ETAPAS[a],u=ETAPAS.length-1;
+ $('etnav').innerHTML=ETAPAS.map((e,i)=>`<button type="button" data-e="${i}" class="${feita(i)?'feita':''}" ${i==a?'aria-current="step"':''}><i>${i+1}</i><span><b>${e.n}</b><small>${e.quando}</small></span></button>`).join('');
+ $('painel').innerHTML=`<h3>${E.t}</h3><p>${E.r}</p><ul class="tar">${E.k.map((k,i)=>caixa(`p${a}-${i}`,...k)).join('')}</ul><div class="cuidado"><b>${E.c[0]}</b>${E.c[1]}</div><p class="fo">Fontes: ${E.f.map(lk).join(', ')}.</p><div class="nav2">${a?`<button type="button" data-e="${a-1}">Etapa anterior</button>`:''}${a<u?`<button type="button" data-e="${a+1}">Próxima etapa</button>`:''}</div>`;
+}
+const pronto=d=>st.ok['na-'+d[0]]||d[4].every((_,i)=>st.ok[`k-${d[0]}-${i}`]);
+function docs(){
+ $('grupos').innerHTML=DOCS.map(d=>`<article data-d="${d[0]}"><header><h3>${d[1]}</h3><span class="onde">${d[2]}</span></header><p class="fo">${d[3]}</p><ul class="tar">${d[4].map((t,i)=>caixa(`k-${d[0]}-${i}`,t)).join('')}${d[5]?caixa('na-'+d[0],'Não se aplica a mim'):''}</ul>${d[6]?`<p class="obs"><b>Observação:</b> ${d[6]}</p>`:''}</article>`).join('');prog();
+}
+function prog(){const n=DOCS.filter(pronto).length;$('ptx').textContent=`${n} de ${DOCS.length} documentos conferidos`;$('pbar').style.width=n/DOCS.length*100+'%';for(const d of DOCS)$('grupos').querySelector(`[data-d=${d[0]}]`).classList.toggle('ok',!!pronto(d))}
+function valores(){
+ const [,s,m,seg,des]=VAL[st.dest],n=st.m,f=v=>s+' '+v.toLocaleString('pt-BR'),desc=st.tarde?m/2:0,aux=m+seg*n+des;
+ $('mtx').textContent=n+' meses';$('tot').textContent=f(aux+2*m);
+ $('itens').innerHTML=[['Auxílio deslocamento','Ida e volta',des],['Auxílio instalação','Parcela única',m],['Auxílio seguro-saúde',`${n} meses de ${f(seg)}`,seg*n],['Duas mensalidades',`2 parcelas de ${f(m)}`,2*m]].map(i=>`<div><dt>${i[0]}<span>${i[1]}</span></dt><dd>${f(i[2])}</dd></div>`).join('');
+ $('resto').innerHTML=`<div><dt>Mensalidades seguintes<span>${n-2} parcelas${desc?`, com desconto de ${f(desc)} pela chegada tardia`:''}</span></dt><dd>${f((n-2)*m-desc)}</dd></div><div class="soma"><dt>Total da bolsa</dt><dd>${f(aux+n*m-desc)}</dd></div>`;
+}
+
+$('vis').innerHTML=VISTO.map((v,i)=>caixa('v-'+i,...v)).join('');
+$('dest').innerHTML=VAL.map((v,i)=>`<option value="${i}">${v[0]}</option>`).join('');
+$('ms').innerHTML=MSG.map((m,i)=>`<article><h3>${m[0]}</h3><p class="fo">Para: ${m[1]}</p><pre>${m[2]}</pre><button type="button" class="sec" data-m="${i}">Copiar mensagem</button></article>`).join('');
+$('faq').innerHTML=FAQ.map((f,i)=>`<details ${i==1?'open':''}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('sis').innerHTML=SIS.map(s=>`<div><dt>${s[2]?`<a href="${s[2]}" target="_blank" rel="noopener">${s[0]}</a>`:s[0]}</dt><dd>${s[1]}</dd></div>`).join('');
+$('fl').innerHTML=Object.keys(FONTES).map(f=>`<li>${lk(f)}<span>${FONTES[f][1]}</span></li>`).join('');
+{const A=ANUNCIO,a=$('anuncio');$('faixa-anuncio').hidden=!A.mostrar;
+if(A.imagem){const i=new Image();i.src=A.imagem;i.alt=A.texto||'Anúncio';a.replaceChildren(i);a.classList.add('img')}else if(A.texto){a.textContent=A.texto;a.classList.add('on')}
+if(A.link){a.href=A.link;a.target='_blank';a.rel='sponsored noopener'}}
+if(REPO){$('repo').href=REPO;$('repo').hidden=false}
+$('dest').value=st.dest;$('meses').value=st.m;$('tarde').checked=st.tarde;
+datas();etapas();docs();valores();
+const centra=()=>{const n=$('etnav');n.scrollLeft=n.querySelector('[aria-current]').offsetLeft-n.offsetLeft-16};centra();
+
+const modo=()=>{const e=document.documentElement.dataset.modo=='escuro';$('modo').innerHTML=e?'<span>Modo&nbsp;</span>claro':'<span>Modo&nbsp;</span>escuro';$('modo').setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro')};modo();
+$('modo').addEventListener('click',()=>{const R=document.documentElement,e=R.dataset.modo!='escuro';if(e)R.dataset.modo='escuro';else delete R.dataset.modo;try{localStorage.setItem('guia-modo',e?'escuro':'claro')}catch{}modo()});
+$('jan').addEventListener('click',e=>{const b=e.target.closest('[data-mes]');if(!b)return;if(!(b.classList.contains('vista')&&b.getAttribute('aria-pressed')=='true')){st.mes=+b.dataset.mes;st.ini=`2027-${String(st.mes+1).padStart(2,'0')}-01`}salva();datas()});
+$('ini').addEventListener('change',e=>{const v=e.target.value;if(!/^202[78]-/.test(v))return avisa('Informe uma data de 2027 ou 2028');st.ini=v;salva();datas()});
+$('passos').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;const baixo=b.closest('.nav2');st.p=+b.dataset.e;salva();etapas();centra();$('etnav').querySelector('[aria-current]').focus({preventScroll:true});if(baixo)$('passos').scrollIntoView()});
+document.addEventListener('change',e=>{const id=e.target.dataset?.id;if(!id)return;st.ok[id]=e.target.checked;salva();if(id[0]=='p')$('etnav').children[st.p].classList.toggle('feita',feita(st.p));else prog()});
+$('copdoc').addEventListener('click',()=>{const t=DOCS.filter(d=>!pronto(d)).map(d=>`${d[1]} (${d[2]})\n`+d[4].filter((_,i)=>!st.ok[`k-${d[0]}-${i}`]).map(x=>'- '+x).join('\n')).join('\n\n');t?copia(t):avisa('Todos os documentos estão conferidos')});
+$('ms').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)copia(MSG[b.dataset.m][2])});
+$('dest').addEventListener('change',e=>{st.dest=+e.target.value;salva();valores()});
+$('meses').addEventListener('input',e=>{st.m=+e.target.value;salva();valores()});
+$('tarde').addEventListener('change',e=>{st.tarde=e.target.checked;salva();valores()});
+}
+</script>
+</body>
+</html>
