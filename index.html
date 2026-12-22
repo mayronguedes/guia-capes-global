@@ -47,6 +47,8 @@ header nav a:hover{background:#fff8}
 <style>
 .hero{background:var(--sol);color:var(--noite);padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,72px)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero{position:relative;overflow:hidden}.hero .w{position:relative}#fogos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lado{display:grid;gap:28px;justify-items:center}.lado .jan{width:100%}
 .hero .txt{display:grid;gap:20px;justify-items:start}.hero p{font-size:19px;max-width:44ch}.hero .peq{font-size:15px}
 .jan{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.4vw,32px)}
 .jan .vista{display:block;width:100%;background:none;border:0;padding:0;border-radius:44%}
@@ -59,14 +61,13 @@ header nav a:hover{background:#fff8}
 .vista[aria-pressed=true] .cort{transform:translateY(-262px)}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.jan{max-width:480px;width:100%;margin:auto}}
 </style>
-<div class="hero"><div class="w">
+<div class="hero"><canvas id="fogos" aria-hidden="true"></canvas><div class="w">
 <div class="txt">
 <h1>Sua bolsa do CAPES&#8209;Global.edu foi aprovada. Veja como implementar</h1>
 <p>Do aceite no SCBA à comprovação de chegada, com o que a CAPES pede em cada etapa. País e vigência mudam para cada bolsista, conforme o cronograma enviado. Escolha o seu mês de início para começar.</p>
-<a class="bt" href="#passos">Começar pelo aceite</a>
 <p class="peq">Guia independente, feito por quem também está no processo. Não é uma página da CAPES: o que vale é o seu edital e o que chegar pelo Linha Direta.</p>
 </div>
-<div class="jan" id="jan">
+<div class="lado"><div class="jan" id="jan">
 <div><button type="button" class="vista" data-mes="2" aria-pressed="true" aria-label="Início em março ou abril">
 <svg viewBox="0 0 260 340" aria-hidden="true"><defs><clipPath id="c1"><rect x="24" y="24" width="212" height="292" rx="88"/></clipPath></defs><rect x="2" y="2" width="256" height="336" rx="108" fill="#fff"/><rect x="14" y="14" width="232" height="312" rx="97" fill="#e9e4d6"/>
 <g clip-path="url(#c1)"><rect width="260" height="340" fill="#5db4f5"/><rect y="150" width="260" height="90" fill="#93d0fb"/><circle cx="186" cy="92" r="26" fill="#fff6d0"/><path d="M0 232q130-34 260 0v110H0z" fill="#1550d6"/><path d="M30 262q40-22 74-6t44 30q-60 24-118 6z" fill="#2f9e62"/><g fill="#fff"><ellipse cx="78" cy="138" rx="44" ry="13"/><ellipse cx="98" cy="126" rx="26" ry="15"/><ellipse cx="196" cy="196" rx="50" ry="12"/><ellipse cx="180" cy="186" rx="24" ry="13"/></g><path d="M260 236 104 214l-22-30-8 2 8 34 178 62z" fill="#f4f6fb"/><path d="M260 262 84 220l-2 0 178 62z" fill="#b9c4da"/><path d="M104 214 82 184l-8 2 8 34z" fill="#e2432f"/>
@@ -77,7 +78,10 @@ header nav a:hover{background:#fff8}
 <g clip-path="url(#c2)"><rect width="260" height="340" fill="#3b3f97"/><rect y="96" width="260" height="70" fill="#c2558f"/><rect y="150" width="260" height="100" fill="#ff8a5c"/><circle cx="92" cy="206" r="34" fill="#ffe08a"/><path d="M0 232q130-34 260 0v110H0z" fill="#1b2560"/><g fill="#ffe08a"><circle cx="70" cy="270" r="2.5"/><circle cx="84" cy="276" r="2"/><circle cx="96" cy="266" r="2.5"/><circle cx="112" cy="280" r="2"/><circle cx="126" cy="270" r="2"/><circle cx="104" cy="292" r="2.5"/></g><g fill="#ffd0bd"><ellipse cx="180" cy="128" rx="46" ry="10"/><ellipse cx="164" cy="119" rx="22" ry="11"/></g><path d="M260 236 104 214l-22-30-8 2 8 34 178 62z" fill="#dfe0f2"/><path d="M260 262 84 220l-2 0 178 62z" fill="#8f93c4"/><path d="M104 214 82 184l-8 2 8 34z" fill="#e2432f"/>
 <g class="cort"><rect y="0" width="260" height="300" fill="#f6f2e8"/><rect y="286" width="260" height="14" fill="#dcd5c3"/><rect x="104" y="264" width="52" height="9" rx="4.5" fill="#c4bba5"/></g></g></svg>
 </button><div class="ms2"><button type="button" data-mes="8" aria-pressed="false">Setembro</button><button type="button" data-mes="9" aria-pressed="false">Outubro</button></div></div>
-</div></div></div>
+</div>
+<a class="bt" href="#passos">Começar pelo aceite</a>
+</div>
+</div></div>
 
 <style>
 .anu{background:var(--bg);padding-block:14px}.anu small{display:block;font-size:13px;color:var(--mudo);margin-bottom:5px}
@@ -111,7 +115,7 @@ input[type=checkbox]:checked{background:#1550d6;border-color:#1550d6}input[type=
 .cuidado{background:var(--campo);padding:20px 24px;border-radius:14px}.cuidado b{display:block;margin-bottom:4px}
 .nav2{display:flex;gap:12px;flex-wrap:wrap}.nav2 button,.sec{min-height:46px;padding:10px 20px;border-radius:99px;border:2px solid var(--ink);background:none;font-weight:600}
 .fo{font-size:15px;color:var(--mudo)}
-@media(max-width:860px){.et{grid-template-columns:minmax(0,1fr)}.et nav{display:flex;overflow-x:auto;gap:8px;margin-inline:-16px;padding:4px 16px 8px}.et nav button{flex:none;width:148px;grid-template-columns:minmax(0,1fr);gap:4px;align-content:start}.et nav button::before{display:none}}
+@media(max-width:860px){.et{grid-template-columns:minmax(0,1fr)}.et nav{display:flex;overflow-x:auto;gap:8px;margin-inline:-16px;padding:4px 16px 8px}.et nav button{flex:none;width:148px;grid-template-columns:minmax(0,1fr);gap:4px;align-content:start}.et nav button:not(:last-child)::before{left:34px;right:-8px;top:28px;bottom:auto;width:auto;height:2px}}
 </style>
 <style>
 .calma{padding-block:clamp(40px,6vw,64px) 0}.calma .w>div{border:3px solid var(--sol);border-radius:20px;padding:clamp(22px,3.5vw,36px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px clamp(24px,5vw,64px);align-items:center}
@@ -223,12 +227,18 @@ footer ul{list-style:none;margin:28px 0 36px;padding:0;columns:2;column-gap:56px
 <ul id="fl"></ul>
 <p><b>Contato do programa na CAPES:</b> capesglobal.edu@capes.gov.br. Central 0800 061 6161, opção 7, de segunda a sexta, das 8h às 20h.</p>
 <p class="fo" style="margin-top:16px">Este site não tem vínculo com a CAPES nem com o MEC. <a id="repo" hidden>Sugerir correção no GitHub</a></p></div></footer>
+<style>
+#topo{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:20px;z-index:8;width:52px;height:52px;border-radius:50%;border:2px solid #16203a;background:#ffc61a;color:#16203a;display:grid;place-items:center;padding:0;box-shadow:0 0 0 2px #fff}
+#topo:focus-visible{outline-color:#1550d6;outline-offset:4px}
+@media(max-width:600px){#aviso{bottom:88px}}
+</style>
+<button type="button" id="topo" aria-label="Voltar para o topo" title="Voltar para o topo" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 <div id="aviso" role="status" hidden></div>
 
 <script>
 {
 /* ============ CONTEÚDO: edite aqui ============ */
-const REPO='https://github.com/mayronguedes/guia-capes-global/issues'; // cole o endereço do repositório para mostrar o link "Sugerir correção no GitHub"
+const REPO=''; // cole o endereço do repositório para mostrar o link "Sugerir correção no GitHub"
 
 // ANÚNCIO, acima da contagem de dias. mostrar:true exibe a faixa, mostrar:false esconde. Preencha link e texto, ou link e imagem
 // (coloque a imagem na mesma pasta do index.html, por exemplo 'anuncio.png', de 970 x 90).
@@ -389,6 +399,21 @@ const centra=()=>{const n=$('etnav');n.scrollLeft=n.querySelector('[aria-current
 
 const modo=()=>{const e=document.documentElement.dataset.modo=='escuro';$('modo').innerHTML=e?'<span>Modo&nbsp;</span>claro':'<span>Modo&nbsp;</span>escuro';$('modo').setAttribute('aria-label',e?'Mudar para o modo claro':'Mudar para o modo escuro')};modo();
 $('modo').addEventListener('click',()=>{const R=document.documentElement,e=R.dataset.modo!='escuro';if(e)R.dataset.modo='escuro';else delete R.dataset.modo;try{localStorage.setItem('guia-modo',e?'escuro':'claro')}catch{}modo()});
+// fogos da abertura: tocam uma vez ao abrir a página, atrás do título
+{const c=$('fogos'),x=c.getContext('2d'),COR=['#ffffff','#e2432f','#1550d6','#178a4c'],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,area,sobe=[],faisca=[],n=0,prox=.3,ant=0;
+const ac=(a,b)=>a+Math.random()*(b-a);
+const mede=()=>{const b=c.getBoundingClientRect(),h=document.querySelector('.hero h1').getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=b.width;H=b.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);x.lineCap='round';area={l:h.left-b.left,t:h.top-b.top,w:h.width,h:h.height}};
+const estoura=(X,Y,k)=>{const q=34,v=ac(120,175);for(let i=0;i<q;i++){const a=i/q*6.283,f=v*(i%2?1:.58);faisca.push({x:X,y:Y,vx:Math.cos(a)*f,vy:Math.sin(a)*f,t:0,d:ac(1.1,1.6),k:i%2?k:COR[(COR.indexOf(k)+1)%4]})}};
+const quadro=t=>{const dt=Math.min(.04,(t-ant)/1000||0);ant=t;prox-=dt;
+ if(n<9&&prox<=0){const Y=area.t+ac(-.05,.95)*area.h;sobe.push({x:area.l+ac(.02,1)*area.w,y:Math.min(H,Y+260),Y,k:COR[n%4]});n++;prox=n%3?.28:.95}
+ x.clearRect(0,0,W,H);
+ sobe=sobe.filter(p=>{p.y-=430*dt;x.globalAlpha=1;x.strokeStyle=p.k;x.lineWidth=3;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x,p.y+18);x.stroke();if(p.y<=p.Y){estoura(p.x,p.Y,p.k);return false}return true});
+ faisca=faisca.filter(p=>{p.t+=dt;if(p.t>p.d)return false;const f=Math.exp(-1.7*dt);p.vx*=f;p.vy=p.vy*f+70*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;x.globalAlpha=1-(p.t/p.d)**2;x.strokeStyle=p.k;x.lineWidth=3.2;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*.09,p.y-p.vy*.09);x.stroke();return true});
+ if(n<9||sobe.length||faisca.length)requestAnimationFrame(quadro);else x.clearRect(0,0,W,H)};
+if(!calmo){mede();addEventListener('resize',mede);requestAnimationFrame(t=>{ant=t;quadro(t)})}}
+const topo=()=>{$('topo').hidden=scrollY<500};topo();addEventListener('scroll',topo,{passive:true});
+$('topo').addEventListener('click',()=>{scrollTo({top:0});document.querySelector('header a').focus({preventScroll:true})});
 $('jan').addEventListener('click',e=>{const b=e.target.closest('[data-mes]');if(!b)return;if(!(b.classList.contains('vista')&&b.getAttribute('aria-pressed')=='true')){st.mes=+b.dataset.mes;st.ini=`2027-${String(st.mes+1).padStart(2,'0')}-01`}salva();datas()});
 $('ini').addEventListener('change',e=>{const v=e.target.value;if(!/^202[78]-/.test(v))return avisa('Informe uma data de 2027 ou 2028');st.ini=v;salva();datas()});
 $('passos').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;const baixo=b.closest('.nav2');st.p=+b.dataset.e;salva();etapas();centra();$('etnav').querySelector('[aria-current]').focus({preventScroll:true});if(baixo)$('passos').scrollIntoView()});
