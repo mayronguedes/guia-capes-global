@@ -442,7 +442,7 @@ if(/^https:\/\//.test(APOIO.link)){const d=$('apoio'),visto=()=>{try{localStorag
  $('pix').href=APOIO.link;$('pix').addEventListener('click',()=>d.close());$('fecha').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target==d)d.close()});
  for(const b of document.querySelectorAll('[data-apoio]')){b.hidden=false;b.addEventListener('click',abre)}
  let ja=false;try{ja=!!localStorage.getItem('guia-apoio')}catch{ja=true}
- if(APOIO.abrirSozinho&&!ja){const o=new IntersectionObserver(l=>{if(l[0].isIntersecting){o.disconnect();let q=false;try{q=!!localStorage.getItem('guia-apoio')}catch{}if(!q)abre()}},{rootMargin:'0px 0px -50% 0px'});o.observe($('datas'))}}
+  if(APOIO.abrirSozinho&&!ja){const o=new IntersectionObserver(l=>{if(l[0].isIntersecting){o.disconnect();let q=false;try{q=!!localStorage.getItem('guia-apoio')}catch{}if(!q)abre()}},{rootMargin:'0px 0px -50% 0px'});o.observe($('datas'))}}
 const topo=()=>{$('topo').hidden=scrollY<500};topo();addEventListener('scroll',topo,{passive:true});
 $('topo').addEventListener('click',()=>{scrollTo({top:0});document.querySelector('header a').focus({preventScroll:true})});
 $('jan').addEventListener('click',e=>{const b=e.target.closest('[data-mes]');if(!b)return;if(!(b.classList.contains('vista')&&b.getAttribute('aria-pressed')=='true')){st.mes=+b.dataset.mes;st.ini=`2027-${String(st.mes+1).padStart(2,'0')}-01`}salva();datas()});
