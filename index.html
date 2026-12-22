@@ -456,5 +456,14 @@ $('meses').addEventListener('input',e=>{st.m=+e.target.value;salva();valores()})
 $('tarde').addEventListener('change',e=>{st.tarde=e.target.checked;salva();valores()});
 }
 </script>
+ <!-- ATUALIZAÇÃO AUTOMÁTICA: se houver versão mais nova no ar, recarrega uma vez -->
+<script>
+if(location.hostname.endsWith('github.io'))fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{
+  const m=r.headers.get('last-modified');
+  if(!r.ok||!m||new Date(m)-new Date(document.lastModified)<2000)return;
+  if(sessionStorage.getItem('guia-versao')===m)return;
+  sessionStorage.setItem('guia-versao',m);location.reload();
+}).catch(()=>{});
+</script>
 </body>
 </html>
