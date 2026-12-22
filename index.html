@@ -48,6 +48,9 @@ header nav a:hover{background:#fff8}
 .hero{background:var(--sol);color:var(--noite);padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,72px)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
 .hero{position:relative;overflow:hidden}.hero .w{position:relative}#fogos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.extra{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}.extra:not(:has(>:not([hidden]))){display:none}
+#visitas{font-weight:600}#visitas b{font:700 26px/1 "Familjen Grotesk",sans-serif;margin-right:6px}
+.apoiar{min-height:44px;padding:8px 18px;border:2px solid currentColor;border-radius:99px;background:none;color:inherit;font-weight:600}
 .lado{display:grid;gap:28px;justify-items:center}.lado .jan{width:100%}
 .hero .txt{display:grid;gap:20px;justify-items:start}.hero p{font-size:19px;max-width:44ch}.hero .peq{font-size:15px}
 .jan{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.4vw,32px)}
@@ -67,6 +70,7 @@ header nav a:hover{background:#fff8}
 <h1>Sua bolsa do CAPES&#8209;Global.edu foi aprovada. Veja como implementar</h1>
 <p>Do aceite no SCBA à comprovação de chegada, com o que a CAPES pede em cada etapa. País e vigência mudam para cada bolsista, conforme o cronograma enviado. Escolha o seu mês de início para começar.</p>
 <p class="peq">Guia independente, feito por quem também está no processo. Não é uma página da CAPES: o que vale é o seu edital e o que chegar pelo Linha Direta.</p>
+<div class="extra"><span id="visitas" hidden></span><button type="button" class="apoiar" data-apoio hidden>Apoiar o guia</button></div>
 </div>
 <div class="lado"><div class="jan" id="jan">
 <div><button type="button" class="vista" data-mes="2" aria-pressed="true" aria-label="Início em março ou abril">
@@ -227,19 +231,37 @@ footer ul{list-style:none;margin:28px 0 36px;padding:0;columns:2;column-gap:56px
 <footer id="fontes"><div class="w"><h2>Fontes consultadas</h2><p class="fo">Conteúdo conferido em 22 de dezembro de 2026. Se o seu processo pedir algo diferente, siga a mensagem que você recebeu.</p>
 <ul id="fl"></ul>
 <p><b>Contato do programa na CAPES:</b> capesglobal.edu@capes.gov.br. Central 0800 061 6161, opção 7, de segunda a sexta, das 8h às 20h.</p>
-<p class="fo" style="margin-top:16px">Este site não tem vínculo com a CAPES nem com o MEC. <a id="repo" hidden>Sugerir correção no GitHub</a></p></div></footer>
+<p class="fo" style="margin-top:16px">Este site não tem vínculo com a CAPES nem com o MEC. <a id="repo" hidden>Sugerir correção no GitHub</a></p><button type="button" class="apoiar" data-apoio hidden style="margin-top:20px">Apoiar o guia</button></div></footer>
 <style>
 #topo{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:20px;z-index:8;width:52px;height:52px;border-radius:50%;border:2px solid #16203a;background:#ffc61a;color:#16203a;display:grid;place-items:center;padding:0;box-shadow:0 0 0 2px #fff}
 #topo:focus-visible{outline-color:#1550d6;outline-offset:4px}
 @media(max-width:600px){#aviso{bottom:88px}}
 </style>
 <button type="button" id="topo" aria-label="Voltar para o topo" title="Voltar para o topo" hidden><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+<style>
+#apoio{width:min(460px,calc(100vw - 32px));border:0;border-radius:22px;padding:0;background:var(--bg);color:var(--ink);overflow:hidden}#apoio::backdrop{background:#0b1020b8}
+#apoio h2{background:var(--sol);color:#16203a;font-size:29px;padding:30px 76px 24px 28px}
+#apoio .c{padding:22px 28px 28px;display:grid;gap:14px}#apoio .bt{justify-content:center;background:#1550d6;border-color:#1550d6;min-height:52px}
+#apoio .fo{border-top:1px solid var(--linha);padding-top:14px}
+#fecha{position:absolute;top:18px;right:18px;width:44px;height:44px;border:2px solid #16203a;border-radius:50%;background:none;color:#16203a;font-size:24px;line-height:1;padding:0}
+</style>
+<dialog id="apoio" aria-labelledby="apt"><h2 id="apt">O guia te ajudou?</h2><button type="button" id="fecha" aria-label="Fechar">×</button>
+<div class="c"><p>Ele é gratuito e vai continuar assim. Se quiser contribuir para mantê-lo no ar e atualizado, qualquer valor é bem-vindo.</p>
+<a class="bt" id="pix" target="_blank" rel="noopener">Contribuir pelo LivePix</a>
+<p class="fo">A contribuição é opcional e vai para quem mantém este guia, não para a CAPES. A CAPES não cobra para implementar a bolsa.</p></div></dialog>
 <div id="aviso" role="status" hidden></div>
 
 <script>
 {
 /* ============ CONTEÚDO: edite aqui ============ */
 const REPO='https://github.com/mayronguedes/guia-capes-global/issues'; // cole o endereço do repositório para mostrar o link "Sugerir correção no GitHub"
+
+// CONTADOR de visitas na abertura: só o seu código do GoatCounter, por exemplo 'guiacapes'. Vazio = não aparece.
+const CONTADOR='mayron';
+
+// APOIO: cole o seu link do LivePix. Vazio = botões e popup não aparecem.
+// abrirSozinho:true mostra o popup uma única vez, quando a pessoa chega à seção do visto.
+const APOIO={link:'https://livepix.gg/donatemg',abrirSozinho:true};
 
 // ANÚNCIO, acima da contagem de dias. mostrar:true exibe a faixa, mostrar:false esconde. Preencha link e texto, ou link e imagem
 // (coloque a imagem na mesma pasta do index.html, por exemplo 'anuncio.png', de 970 x 90).
@@ -388,7 +410,7 @@ function valores(){
 $('vis').innerHTML=VISTO.map((v,i)=>caixa('v-'+i,...v)).join('');
 $('dest').innerHTML=VAL.map((v,i)=>`<option value="${i}">${v[0]}</option>`).join('');
 $('ms').innerHTML=MSG.map((m,i)=>`<article><h3>${m[0]}</h3><p class="fo">Para: ${m[1]}</p><pre>${m[2]}</pre><button type="button" class="sec" data-m="${i}">Copiar mensagem</button></article>`).join('');
-$('faq').innerHTML=FAQ.map((f,i)=>`<details ${i==1?'open':''}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+$('faq').innerHTML=FAQ.map((f,i)=>`<details ${i==2?'open':''}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
 $('sis').innerHTML=SIS.map(s=>`<div><dt>${s[2]?`<a href="${s[2]}" target="_blank" rel="noopener">${s[0]}</a>`:s[0]}</dt><dd>${s[1]}</dd></div>`).join('');
 $('fl').innerHTML=Object.keys(FONTES).map(f=>`<li>${lk(f)}<span>${FONTES[f][1]}</span></li>`).join('');
 {const A=ANUNCIO,a=$('anuncio');$('faixa-anuncio').hidden=!A.mostrar;
@@ -414,6 +436,13 @@ const quadro=t=>{const dt=Math.min(.04,(t-ant)/1000||0);ant=t;prox-=dt;
  faisca=faisca.filter(p=>{p.t+=dt;if(p.t>p.d)return false;const f=Math.exp(-1.7*dt);p.vx*=f;p.vy=p.vy*f+70*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;x.globalAlpha=1-(p.t/p.d)**2;x.strokeStyle=p.k;x.lineWidth=3.2;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*.09,p.y-p.vy*.09);x.stroke();return true});
  if(n<9||sobe.length||faisca.length)requestAnimationFrame(quadro);else x.clearRect(0,0,W,H)};
 if(!calmo){mede();addEventListener('resize',mede);requestAnimationFrame(t=>{ant=t;quadro(t)})}}
+if(/^[a-z0-9-]+$/i.test(CONTADOR)){const u=`https://${CONTADOR}.goatcounter.com/count`,e=document.createElement('script');e.dataset.goatcounter=u;e.async=true;e.src='https://gc.zgo.at/count.js';document.body.append(e);
+ fetch(u+'er/TOTAL.json').then(q=>q.ok?q.json():Promise.reject()).then(d=>{const n=+String(d.count).replace(/\D/g,'');if(!n)return;const b=document.createElement('b');b.textContent=n.toLocaleString('pt-BR');$('visitas').replaceChildren(b,n==1?'visita ao guia':'visitas ao guia');$('visitas').hidden=false}).catch(()=>{})}
+if(/^https:\/\//.test(APOIO.link)){const d=$('apoio'),visto=()=>{try{localStorage.setItem('guia-apoio','1')}catch{}},abre=()=>{if(!d.open)d.showModal();visto()};
+ $('pix').href=APOIO.link;$('pix').addEventListener('click',()=>d.close());$('fecha').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target==d)d.close()});
+ for(const b of document.querySelectorAll('[data-apoio]')){b.hidden=false;b.addEventListener('click',abre)}
+ let ja=false;try{ja=!!localStorage.getItem('guia-apoio')}catch{ja=true}
+ if(APOIO.abrirSozinho&&!ja){const o=new IntersectionObserver(l=>{if(l[0].isIntersecting){o.disconnect();let q=false;try{q=!!localStorage.getItem('guia-apoio')}catch{}if(!q)abre()}},{threshold:.4});o.observe($('visto'))}}
 const topo=()=>{$('topo').hidden=scrollY<500};topo();addEventListener('scroll',topo,{passive:true});
 $('topo').addEventListener('click',()=>{scrollTo({top:0});document.querySelector('header a').focus({preventScroll:true})});
 $('jan').addEventListener('click',e=>{const b=e.target.closest('[data-mes]');if(!b)return;if(!(b.classList.contains('vista')&&b.getAttribute('aria-pressed')=='true')){st.mes=+b.dataset.mes;st.ini=`2027-${String(st.mes+1).padStart(2,'0')}-01`}salva();datas()});
